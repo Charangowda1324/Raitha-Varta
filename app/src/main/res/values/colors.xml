@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Farming Palette -->
+    <color name="primary">#2D5A27</color> <!-- Nature Green -->
+    <color name="primary_light">#E8F5E9</color>
+    <color name="primary_dark">#1B331A</color>
+
+    <color name="secondary">#FFAB00</color> <!-- Vibrant Amber -->
+    <color name="secondary_variant">#FFD600</color>
+
+    <color name="surface">#F9FBF9</color>
+    <color name="on_surface">#1A1C1A</color>
+
+    <color name="deep_green">#1B5E20</color>
+    <color name="leaf_green">#4CAF50</color>
+    <color name="amber_accent">#FFC107</color>
+    <color name="sun_white">#FFFFFF</color>
+    <color name="charcoal">#121212</color>
+
+    <color name="scrim_bottom">#CC000000</color>
+    <color name="scrim_top">#66000000</color>
+</resources>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/sun_white"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="@string/settings_title"
+        app:titleTextColor="@color/on_surface"
+        app:elevation="4dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- General Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/general"
+                android:textColor="@color/primary"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-black"
+                android:layout_marginBottom="12dp"
+                android:layout_marginStart="8dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="24dp"
+                app:cardBackgroundColor="@color/sun_white"
+                app:cardElevation="2dp"
+                app:strokeWidth="0dp"
+                android:layout_marginBottom="28dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView style="@style/ProfileLabelStyle" android:text="@string/language" />
+                    <com.google.android.material.button.MaterialButtonToggleGroup
+                        android:id="@+id/languageToggle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        app:singleSelection="true"
+                        app:selectionRequired="true">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/englishButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="@string/english" android:textSize="14sp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/kannadaButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="@string/kannada" android:textSize="14sp" />
+                    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                    <View style="@style/SettingsDivider" />
+
+                    <TextView style="@style/ProfileLabelStyle" android:text="@string/district" />
+                    <TextView android:id="@+id/districtValue" style="@style/ProfileEditStyle" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground" android:text="@string/district_default" />
+
+                    <View style="@style/SettingsDivider" />
+
+                    <TextView style="@style/ProfileLabelStyle" android:text="@string/notification_time" />
+                    <TextView android:id="@+id/notificationTime" style="@style/ProfileEditStyle" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- App Info Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_info"
+                android:textColor="@color/primary"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-black"
+                android:layout_marginBottom="12dp"
+                android:layout_marginStart="8dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="24dp"
+                app:cardBackgroundColor="@color/sun_white"
+                app:cardElevation="2dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/aboutButton"
+                        style="@style/SettingsClickableItem"
+                        android:text="@string/about_us"
+                        app:drawableStartCompat="@android:drawable/ic_dialog_info"
+                        android:drawablePadding="16dp" />
+
+                    <View style="@style/SettingsDivider" android:layout_marginTop="0dp" android:layout_marginBottom="0dp" />
+
+                    <TextView
+                        android:id="@+id/feedbackButton"
+                        style="@style/SettingsClickableItem"
+                        android:text="@string/feedback"
+                        app:drawableStartCompat="@android:drawable/ic_menu_send"
+                        android:drawablePadding="16dp" />
+
+                    <View style="@style/SettingsDivider" android:layout_marginTop="0dp" android:layout_marginBottom="0dp" />
+
+                    <TextView
+                        android:id="@+id/contactSupportButton"
+                        style="@style/SettingsClickableItem"
+                        android:text="@string/contact_support"
+                        app:drawableStartCompat="@android:drawable/ic_menu_help"
+                        android:drawablePadding="16dp" />
+
+                    <View style="@style/SettingsDivider" android:layout_marginTop="0dp" android:layout_marginBottom="0dp" />
+
+                    <TextView
+                        android:id="@+id/privacyPolicyButton"
+                        style="@style/SettingsClickableItem"
+                        android:text="@string/privacy_policy"
+                        app:drawableStartCompat="@android:drawable/ic_lock_lock"
+                        android:drawablePadding="16dp" />
+
+                    <View style="@style/SettingsDivider" android:layout_marginTop="0dp" android:layout_marginBottom="0dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="20dp">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/version"
+                            android:textColor="@color/charcoal"
+                            android:textSize="16sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/app_version"
+                            android:textColor="@color/primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

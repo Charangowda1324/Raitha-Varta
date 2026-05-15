@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_expert_ask.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_expert_ask.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_profile.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_settings.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_login.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_bg_favorite_pulse.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/bg_favorite_pulse.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_ic_launcher.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/xml_file_paths.xml.flat",
+        "source": "com.raithavarta.app-main-45:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/xml_backup_rules.xml.flat",
+        "source": "com.raithavarta.app-main-45:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_item_saved_tip.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/item_saved_tip.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_saved_tips.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_saved_tips.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/xml_data_extraction_rules.xml.flat",
+        "source": "com.raithavarta.app-main-45:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_bg_story_badge.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/bg_story_badge.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_bg_bottom_scrim.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/bg_bottom_scrim.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_signup.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_bg_top_scrim.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/bg_top_scrim.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_item_flashcard.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/item_flashcard.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_bg_image_fallback.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/bg_image_fallback.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_fragment_expert_ask.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/fragment_expert_ask.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_splash.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_flash_card.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_flash_card.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/drawable_bg_action_badge.xml.flat",
+        "source": "com.raithavarta.app-main-45:/drawable/bg_action_badge.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-43:/layout_activity_feedback.xml.flat",
+        "source": "com.raithavarta.app-main-45:/layout/activity_feedback.xml"
+    }
+]
